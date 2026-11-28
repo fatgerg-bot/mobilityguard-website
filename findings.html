@@ -1078,14 +1078,14 @@ main#top:not(.page) > section:not(.hero):not(#dayout){content-visibility:auto;co
   <section class="rf-case band" id="ripple">
     <div class="wrap rf-grid">
       <div class="rf-copy">
-        <span class="rf-tag rf-tag-amber"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg>Faulty charger · found 28 November</span>
-        <h2>A borrowed charger that never got the batteries full</h2>
-        <p class="rf-who">A 24 V scooter (two 12 V batteries) in Kent. The rider borrowed a friend's charger for the day.</p>
+        <span class="rf-tag rf-tag-amber"><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg>Wrong charger · found 28 November</span>
+        <h2>A borrowed charger that didn't suit the scooter</h2>
+        <p class="rf-who">A 24 V scooter (two 12 V batteries) in Kent. The rider borrowed the charger from a friend's newer, bigger scooter for the day.</p>
         <dl class="rf-steps">
           <div><dt>What MobilityGuard saw</dt><dd>For two weeks the scooter's own charger took the batteries to 29.4-29.7 V on every charge. On 28 November the rider plugged in a borrowed charger instead. It charged smoothly for about 15 minutes, then its output started flicking up and down by almost a volt, every second or two. Underneath the flicker the pack sat at about 27.8 V and never climbed to the full-charge level. Nobody had told us about the swap: the readings alone showed this was not the charger the scooter normally gets.</dd></div>
           <div><dt>How it showed up</dt><dd>The tracker reports each change in the battery reading, so the flicker made it send 60 to 75 readings a minute instead of a few, and the battery chart turned into a thick red smear.</dd></div>
-          <div><dt>Why it matters</dt><dd>A charge that stops at 27.8 V leaves lead-acid batteries short of full every night. Over weeks that wears them out early and the range shrinks. A charger output this rough points to a faulty charger, and whoever normally uses it is being undercharged too.</dd></div>
-          <div><dt>What we did</dt><dd>We advised going back to the scooter's own charger and getting the borrowed one checked, and turned the finding into a new check: a charger rippling this much raises a "Charger Check" alert for the dealer, and a charge stuck short of the scooter's usual level is flagged too.</dd></div>
+          <div><dt>Why it matters</dt><dd>A charge that stops at 27.8 V leaves lead-acid batteries short of full every night. Over weeks that wears them out early and the range shrinks. Ripple this big on these batteries means the charger doesn't suit them. It may be built for a bigger battery pack, or set up for a different battery type. It may be perfectly good on its own scooter, but it is the wrong charger for this one.</dd></div>
+          <div><dt>What we did</dt><dd>We advised going back to the scooter's own charger, and turned the finding into a new check: a charger rippling this much raises a "Charger Check" alert for the dealer, and a charge stuck short of the scooter's usual level is flagged too.</dd></div>
         </dl>
         <p class="rf-status"><b>Status:</b> found. Waiting for a charge on the scooter's own charger to confirm it.</p>
       </div>
