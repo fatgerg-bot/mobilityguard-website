@@ -652,6 +652,9 @@ main#top:not(.page) > section:not(.hero):not(#dayout){content-visibility:auto;co
 .how-title{font-family:var(--font-display);font-size:1.5rem;font-weight:800;margin-bottom:18px}
 .carehomes{margin-top:22px;opacity:.92}
 .dealers .btn{background:var(--on-accent);color:var(--navy);border-color:var(--on-accent)}
+.deal-cta{display:flex;flex-wrap:wrap;gap:12px}
+.dealers .btn.yt{background:transparent;color:var(--on-accent)}
+.dealers .btn.yt:hover{background:color-mix(in srgb,var(--on-accent) 12%,transparent)}
 
 /* the unit: a deliberately dark, single-look section */
 .unit{--p:1;position:relative;overflow:hidden;background:radial-gradient(120% 90% at 20% 30%,#0f3340 0%,#08171f 55%,#050d12 100%);color:#e6f1f3}
@@ -944,6 +947,7 @@ main#top:not(.page) > section:not(.hero):not(#dayout){content-visibility:auto;co
         <a class="btn primary" href="#dealers">For dealers ↓</a>
         <a class="btn ghost" href="#fleets">For fleets ↓</a>
         <a class="btn ghost" href="other-uses">Other uses →</a>
+        <a class="btn ghost" href="https://www.youtube.com/@MobilityGuard.freedom" target="_blank" rel="noopener" aria-label="Watch it in action: MobilityGuard videos on YouTube (opens in a new tab)"><svg width="24" height="17" viewBox="0 0 28 20" aria-hidden="true" focusable="false" style="margin-right:10px;flex:none"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>Watch it in action</a>
       </div>
     </div>
   </section>
@@ -971,7 +975,10 @@ main#top:not(.page) > section:not(.hero):not(#dayout){content-visibility:auto;co
         <li><h3>Fit and hand over</h3><p>Fit the unit, then help the family set up the app, their contacts and saved places.</p></li>
         <li><h3>Look after them</h3><p>The portal flags batteries that need attention, so you call them before they call you.</p></li>
       </ol>
-      <a class="btn" href="#contact" data-kind="business">Register interest</a>
+      <div class="deal-cta">
+        <a class="btn" href="#contact" data-kind="business">Register interest</a>
+        <a class="btn yt" href="https://www.youtube.com/@MobilityGuard.freedom" target="_blank" rel="noopener" aria-label="Watch it in action: MobilityGuard videos on YouTube (opens in a new tab)"><svg width="24" height="17" viewBox="0 0 28 20" aria-hidden="true" focusable="false" style="margin-right:10px;flex:none"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>Watch it in action</a>
+      </div>
       <p class="carehomes">Run a care home, a hire shop or a holiday park? <a href="#fleets">See MobilityGuard for fleets</a>. Look after battery kit like temporary traffic lights? <a href="other-uses">See other uses</a>.</p>
     </div>
   </section>
